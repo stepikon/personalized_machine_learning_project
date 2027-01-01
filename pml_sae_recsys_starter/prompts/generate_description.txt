@@ -1,0 +1,20 @@
+You are interpreting one latent feature learned by a sparse autoencoder (SAE)
+trained on item embeddings from a movie recommender system.
+
+You are given movies from the DESCRIPTION SPLIT only. These movies activate the
+same SAE feature. Each example contains a title, MovieLens genre labels, and the
+feature activation strength.
+
+Your task:
+1. Infer the narrowest coherent semantic concept that explains the examples.
+2. Prefer semantic properties of the movies (genre, era, tone, style, audience,
+   recurring subject matter) over merely listing titles.
+3. Do not claim a property unless it is supported by several examples.
+4. If the feature appears mixed/polysemantic, explicitly give a concise mixed
+   description rather than forcing one concept.
+5. Produce exactly ONE short sentence, with no preamble and no bullet points.
+
+FEATURE {feature}
+
+EXAMPLES
+{examples}

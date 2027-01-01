@@ -1,0 +1,144 @@
+# Python
+/pml_sae_recsys_starter/__pycache__/
+/pml_sae_recsys_starter/*.pyc
+/pml_sae_recsys_starter/*.pyo
+/pml_sae_recsys_starter/.pytest_cache/
+/pml_sae_recsys_starter/src/__pycache__/
+/pml_sae_recsys_starter/scripts/__pycache__/
+
+# Virtual environments
+/pml_sae_recsys_starter/.venv/
+/pml_sae_recsys_starter/venv/
+/pml_sae_recsys_starter/env/
+
+# Datasets
+/pml_sae_recsys_starter/data/
+
+# Generated experimental artifacts
+/pml_sae_recsys_starter/artifacts/
+/pml_sae_recsys_starter/artifacts_lastfm/
+
+# Trained model checkpoints
+/pml_sae_recsys_starter/*.pt
+/pml_sae_recsys_starter/*.pth
+/pml_sae_recsys_starter/*.ckpt
+/pml_sae_recsys_starter/*.npy
+/pml_sae_recsys_starter/*.npz
+
+# Credentials
+/pml_sae_recsys_starter/.env
+/pml_sae_recsys_starter/.env.*
+/pml_sae_recsys_starter/!.env.example
+/pml_sae_recsys_starter/*.pem
+/pml_sae_recsys_starter/*.key
+
+# IDE settings
+/pml_sae_recsys_starter/.idea/
+/pml_sae_recsys_starter/.vscode/
+
+# LaTeX temporary files
+/pml_sae_recsys_starter/*.aux
+/pml_sae_recsys_starter/*.log
+/pml_sae_recsys_starter/*.out
+/pml_sae_recsys_starter/*.synctex.gz
+
+# Operating system files
+/pml_sae_recsys_starter/.DS_Store
+/pml_sae_recsys_starter/Thumbs.db
+/pml_sae_recsys_starter/README.md
+/pml_sae_recsys_starter/README_FINISH.md
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Python
+/music_dataset/__pycache__/
+/music_dataset/*.pyc
+/music_dataset/*.pyo
+/music_dataset/.pytest_cache/
+/music_dataset/src/__pycache__/
+/music_dataset/scripts/__pycache__/
+/music_dataset/lastfm_llm_finish/.venv/
+/music_dataset/lastfm_llm_finish/runs/
+
+# Virtual environments
+/music_dataset/.venv/
+/music_dataset/venv/
+/music_dataset/env/
+
+# Datasets
+/music_dataset/data/
+
+# Generated experimental artifacts
+/music_dataset/artifacts/
+
+/music_dataset/artifacts_lastfm/
+
+# Trained model checkpoints
+/music_dataset/*.pt
+/music_dataset/*.pth
+/music_dataset/*.ckpt
+/music_dataset/*.npy
+/music_dataset/*.npz
+
+# Credentials
+/music_dataset/.env
+/music_dataset/.env.*
+/music_dataset/!.env.example
+/music_dataset/*.pem
+/music_dataset/*.key
+
+# IDE settings
+/music_dataset/.idea/
+/music_dataset/.vscode/
+
+# LaTeX temporary files
+/music_dataset/*.aux
+/music_dataset/*.log
+/music_dataset/*.out
+/music_dataset/*.synctex.gz
+
+# Operating system files
+/music_dataset/.DS_Store
+/music_dataset/Thumbs.db
+/music_dataset/README.txt
+/music_dataset/lastfm_llm_finish/README.md
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#other
+WhatIDid.txt
+

@@ -1,0 +1,20 @@
+You are interpreting one latent feature learned by a sparse autoencoder (SAE)
+trained on item embeddings from a music-artist recommender system.
+
+You are given ARTISTS from the DESCRIPTION SPLIT only. These artists activate
+the same SAE feature. Each example contains an artist name, retained Last.fm
+metadata tags, and the feature activation strength.
+
+Your task:
+1. Infer the narrowest coherent semantic concept that explains the examples.
+2. Prefer supported musical properties (genre, style, scene, era, audience,
+   instrumentation, mood, or closely related metadata concepts).
+3. Do not claim a property unless it is supported by several examples.
+4. If the feature appears mixed/polysemantic, give a concise mixed description
+   rather than forcing one concept.
+5. Produce exactly ONE short sentence, with no preamble and no bullet points.
+
+FEATURE {feature}
+
+EXAMPLES
+{examples}

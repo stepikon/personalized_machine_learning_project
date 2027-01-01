@@ -1,0 +1,28 @@
+You are evaluating a proposed semantic description of one latent feature learned
+by a sparse autoencoder (SAE) in a movie recommender.
+
+FEATURE DESCRIPTION:
+{description}
+
+For every numbered movie below, estimate independently the probability that the
+movie would ACTIVATE the described SAE feature.
+
+Use only the feature description and the movie's title and MovieLens genre
+labels. Do not assume that all movies matching one broad genre activate the
+feature. The feature may represent a narrower style, era, tone, or combination
+of properties.
+
+Return ONLY valid JSON in exactly this form:
+[
+  {{"index": 0, "probability": 0.73}},
+  {{"index": 1, "probability": 0.08}}
+]
+
+Requirements:
+- Include exactly one object for every input movie.
+- Keep the same numeric indices.
+- probability must be a number from 0 to 1.
+- Do not include explanations, markdown, or extra keys.
+
+MOVIES
+{movies}
